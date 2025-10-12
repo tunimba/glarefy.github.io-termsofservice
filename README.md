@@ -19,11 +19,11 @@ The Application allows you to upload photos to remove glare and reflections from
 - Uploaded images are used strictly for glare and reflection removal purposes.
 
 # 4. Subscriptions & Payments
-- Premium features of the Application may require a subscription or in-app purchase:
+- This app requires a subscription to remove glare and reflections from your glasses and sunglasses:
 - Payments are processed securely via Apple App Store.
 - Subscriptions automatically renew unless cancelled before the renewal date.
 - You can manage or cancel your subscription in your App Store account settings.
-- Refunds are subject to Apple’s policies.
+- Refunds are subject to Apple’s policies. 
 
 # 5. Intellectual Property
 All rights, title, and interest in the Application, including trademarks, content, and code, are owned by Tunahan Aktay or its licensors. You may not use these without prior written permission.
