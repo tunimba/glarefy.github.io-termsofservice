@@ -1,5 +1,5 @@
 # Terms of Use – Glarefy: Glare Remover from Glasses
-Last Updated: [2025/10/4]
+Last Updated: [2026/3/15]
 
 # 1. Acceptance of Terms
 By downloading, installing, or using the Glarefy application (the "Application"), you agree to be bound by these Terms of Use. If you do not agree, please do not use the Application.
@@ -54,4 +54,4 @@ We may update these Terms of Use from time to time. Updates will be posted on th
 
 # 12. Contact Information
 If you have any questions about these Terms, please contact us:
-Email: app.glarefy@gmail.com
+Email: tunahanaktay.apps@gmail.com
